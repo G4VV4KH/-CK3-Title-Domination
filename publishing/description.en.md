@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- 🟢 **Version 0.1.1** · Targets CK3 **1.21.0.3**.
+- 🟢 **Version 0.1.1** · Targets CK3 **1.21.1**.
 - 🟢 Independent landed rulers can proclaim an uncreated duchy, kingdom, empire or hegemony.
 - 🟢 Choose which titles qualify, how second-phase wars work and how often AI rulers start campaigns.
 - 🟢 **Languages:** English, French, German, Japanese, Korean, Polish, Russian, Simplified Chinese and Spanish.
